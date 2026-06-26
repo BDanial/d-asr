@@ -1,0 +1,15 @@
+[project]
+name = "d-asr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "datasets>=5.0.0",
+    "jiwer>=4.0.0",
+    "matplotlib>=3.11.0",
+    "speechbrain>=1.1.0",
+    "torchcodec>=0.14.0",
+    "tqdm>=4.68.3",
+    "transformers>=5.12.1",
+]
